@@ -1,0 +1,17 @@
+.foot {
+  position: fixed;
+  bottom: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  width: 100%;
+
+  background-color: rgb(160, 111, 48);
+}
+
+.task {
+  padding-right: 200px;
+  margin: 50px;
+}

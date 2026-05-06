@@ -1,0 +1,31 @@
+.items {
+  width: 500px;
+  color: #353935;
+  font-size: 20px;
+  margin: 0 auto;
+}
+
+.itemName {
+  font-weight: bold;
+  padding: 20px;
+}
+
+.line {
+  border: 1px;
+}
+
+.deleteBtn {
+  float: right;
+  padding: 10px 20px 10px 20px;
+  border: none;
+  background-color: rgb(160, 111, 48);
+  width: 50px;
+  border-radius: 10px;
+  text-align: center;
+  color: aliceblue;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+}
